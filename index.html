@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дамбо: маленькие ушастики с большим сердцем</title>
+    <style>
+        @media (min-width:900px) {
+            .card-container {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .card {
+                max-width: 400px;
+            }
+
+            img {
+                float: left;
+                display: block;
+                height: 150px;
+                margin-right: 20px;
+                border-radius: 10px;
+            }
+
+            .header-image {
+                width: 100%;
+                max-height: 300px;
+                object-fit: cover;
+                border-radius: 0;
+            }
+        }
+
+        @media (min-width:100px) and (max-width:650px) {
+            .button {
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                display: block;
+            }
+        }
+
+        @media (min-width:100px) and (max-width:950px) {
+            .card-container {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .card img {
+                display: none;
+            }
+
+            .header-image {
+                display: block;
+                width: 100%;
+                max-height: 200px;
+                object-fit: cover;
+            }
+        }
+
+        .card {
+            border-radius: 20px;
+            border-style: dotted;
+            border-color: #c19ac7;
+            margin: 10px;
+            background-color: #f5f0ff;
+            padding-left: 40px;
+            padding-right: 20px;
+            padding-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        p {
+            font-family: 'Georgia', serif;
+            color: #5d4e75;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            border-style: solid;
+            border-color: #9c7cc5;
+            border-radius: 10px;
+            background-color: #9c7cc5;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            font-size: large;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .button:hover {
+            background-color: #7b5fa5;
+        }
+
+        .header {
+            display: block;
+            background: linear-gradient(to right, #e6d7ff, #d4c2ec);
+            height: auto;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 3px dotted #c19ac7;
+        }
+
+        h1 {
+            display: block;
+            align-content: center;
+            font-family: 'Arial', sans-serif;
+            font-size: xx-large;
+            color: #5d4e75;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #7b5fa5;
+            font-family: 'Arial', sans-serif;
+            border-bottom: 1px dotted #c19ac7;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #8a6db3;
+            font-family: 'Arial', sans-serif;
+        }
+
+        ul {
+            font-family: 'Georgia', serif;
+            color: #5d4e75;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #e6d7ff;
+            border: 2px dashed #c19ac7;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #7b5fa5;
+            font-style: italic;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <img src="крыса.jpg" alt="Дамбо крыса с большими ушками" class="header-image">
+        <h1>Дамбо: маленькие ушастики с большим сердцем</h1>
+        <a class="button" href="#contact">Узнать больше о дамбо</a>
+    </div>
+    <div class="card-container">
+        <section class="card">
+            <h2>Очаровательные друзья</h2>
+            <div> 
+            <img src="rat.jpg" alt= "Фото дамбо: ушастик с умным взглядом">
+        </div>
+            <p>Если вы ищете не просто питомца, а настоящего друга с умным взглядом и нежной душой, присмотритесь к декоративным крысам породы дамбо. Их визитная карточка — большие, круглые, низко посаженные ушки, которые делают их похожими на маленьких диснеевских слонят. Но за этой милой внешностью скрывается личность, способная подарить море любви.</p>
+        </section>
+        
+        <section class="card">
+            <h2>История породы</h2>
+            <div> 
+                <img src="rat2.jpg">
+            </div>
+            <p>Интересно, что порода дамбо — не результат многовековой селекции, а довольно молодая случайность. Эти крысы с необычными ушками впервые появились в Калифорнии (США) в начале 1990-х годов в результате спонтанной генетической мутации. Название, конечно же, дали в честь слоненка Дамбо из знаменитого мультфильма Disney.</p>
+            <p>Мутация оказалась устойчивой, и необычный вид так полюбился людям, что дамбо быстро стали отдельной и одной из самых популярных пород декоративных крыс. Важно помнить, что дамбо — это разновидность по типу телосложения (а именно по форме ушей), поэтому они могут быть любого окраса и типа шерсти.</p>
+        </section>
+        
+        <section class="card">
+            <div> 
+                <img src="rat3.jpg">
+            </div>
+            <h2>Характер дамбо</h2>
+            <p>Говорят, что дамбо — одна из самых спокойных и ласковых пород. И это правда! Они невероятно ориентированы на человека. В отличие от своих более шустрых сородичей, многие дамбо — настоящие лежебоки. Они обожают засыпать на коленях под мягкие почесывания за ушком, мурлыкая от удовольствия.</p>
+            <p>Их ум поражает: они быстро учатся откликаться на кличку, узнают хозяина по шагам и могут освоить простые команды. Но не обманывайтесь их флегматичностью! Как и все крысы, они очень игривы. Будьте готовы к тому, что ваш дамбо с радостью будет «воровать» бумажные салфетки, чтобы обустроить уютное гнездышко, и с азартом исследовать каждую новую игрушку в клетке.</p>
+        </section>
+        
+        <section class="card">
+            <div> 
+                <img src="rat4.jpg">
+            </div>
+            <h2>Правильный уход</h2>
+            <p>Содержание крысы — это не сложно, но требует ответственности. Ваш ушастик будет счастлив, если вы обеспечите ему несколько важных вещей:</p>
+            <section>
+                <h3>Основные потребности:</h3>
+                <ul>
+                    <li><strong>Просторный дом:</strong> Клетка должна быть большой, с несколькими этажами. Обязательны полочки, гамаки, лесенки и домик-укрытие.</li>
+                    <li><strong>Правильная еда:</strong> Основа рациона — специальная зерновая смесь для крыс. Дополняйте овощами, фруктами, немного вареного яйца или курицы.</li>
+                    <li><strong>Чистота:</strong> Раз в неделю мойте клетку, ежедневно меняйте воду и убирайте несъеденные скоропортящиеся продукты.</li>
+                    <li><strong>Безопасность:</strong> Выпуская питомца побегать, убедитесь, что убраны провода, ядовитые растения и нет опасных щелей.</li>
+                </ul>
+            </section>
+        </section>
+        
+        <section class="card">
+            <div> 
+                <img src="rat5.jpg">
+            </div>
+            <h2>Социализация и приручение</h2>
+            <p>Это самый важный и приятный этап. Ваша задача — стать для крысы источником позитива, а не стресса.</p>
+            <section>
+                <h3>Шаги к дружбе:</h3>
+                <ul>
+                    <li><strong>Начните с доверия:</strong> Первые дни не хватайте питомца резко. Разговаривайте спокойным голосом, предлагайте лакомство с руки.</li>
+                    <li><strong>Знакомьтесь на нейтральной территории:</strong> Позвольте ему выйти из клетки самому. Положите лакомство на колени или на руку.</li>
+                    <li><strong>Берите на руки правильно:</strong> Подводите руку сбоку, а не сверху. Аккуратно подхватывайте под грудку, поддерживая задние лапки.</li>
+                    <li><strong>Общайтесь каждый день:</strong> Чем больше времени проводите вместе, тем крепче будет ваша связь.</li>
+                </ul>
+            </section>
+        </section>
+        
+        <section class="card">
+            <div> 
+                <img src="rat6.jpg">
+            </div>
+            <h2>Советы от бывалого</h2>
+            <section>
+                <ul>
+                    <li><strong>Запаситесь терпением:</strong> Каждая крыса уникальна. Одна сразу пойдет на контакт, другой потребуется неделя или две.</li>
+                    <li><strong>Их век недолог:</strong> К сожалению, крысы живут в среднем 2-3 года. Эта боль расставания — цена за невероятную любовь.</li>
+                    <li><strong>Они оставляют след в душе:</strong> Говорят, что крыса — это не просто грызун, это маленькая собака с большим сердцем и умом примата.</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Удивительные факты:</h3>
+                <ul>
+                    <li><strong>Зубки-растишки:</strong> Зубы у крыс постоянно растут на протяжении всей жизни! Чтобы стачивать их, дамбо будет грызть специальные минеральные камни.</li>
+                    <li><strong>Компания до конца:</strong> В дикой природе крысы живут большими семьями. Домашней крысе жизненно необходим сородич для игр и общения.</li>
+                </ul>
+            </section>
+            <p>Подарите свое сердце дамбо, и вы получите в ответ преданного, умного и невероятно красивого друга, который научит вас ценить каждое мгновение.</p>
+        </section>
+    </div>
+    
+    <div class="card" id="contact" style="margin: 20px auto; max-width: 600px; text-align: center;">
+        <h2>Узнать больше о дамбо</h2>
+        <p>Если вас заинтересовали эти удивительные создания, свяжитесь с нами для получения дополнительной информации!</p>
+        <a class="button" href="tel:+79500841633">Позвонить мне</a>
+    </div>
+</body>
+
+</html>
